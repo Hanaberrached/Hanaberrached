@@ -1,13 +1,23 @@
-# Hana Berrached
+# Bonjour, moi c’est Hana 👋
 
-## Featured project
+Ingénieure en systèmes d’information formée au **CESI**, je recherche mon **premier emploi**. Mon parcours associe développement, intelligence artificielle et cybersécurité. J’ai développé des outils Python chez Camileia, contribué au pilotage de projets IA chez Comutitres et réalisé des investigations numériques chez Uriel Expert.
 
-### À toute · Mobile app
+**Développement** &nbsp; ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-222222?style=flat&logo=flask&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+**IA et automatisation** &nbsp; ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white) ![Amazon Bedrock](https://img.shields.io/badge/Amazon%20Bedrock-232F3E?style=flat) ![GitLab](https://img.shields.io/badge/GitLab-E24329?style=flat&logo=gitlab&logoColor=white)
+
+**Investigation numérique** &nbsp; ![Cellebrite](https://img.shields.io/badge/Cellebrite-005A9C?style=flat) ![FTK Imager](https://img.shields.io/badge/FTK%20Imager-374151?style=flat) ![DB Browser for SQLite](https://img.shields.io/badge/DB%20Browser%20for%20SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+
+**Gestion de projet** &nbsp; ![Agile](https://img.shields.io/badge/Agile-2563EB?style=flat) ![Project Monitor](https://img.shields.io/badge/Project%20Monitor-5B21B6?style=flat) ![Microsoft Office](https://img.shields.io/badge/Microsoft%20Office-C43E1C?style=flat)
+
+## Projet à la une
+
+### À toute · Application mobile
 
 <a href="https://github.com/Hanaberrached/a-tte-showcase">
-  <img src="https://raw.githubusercontent.com/Hanaberrached/a-tte-showcase/main/assets/screens/atte-landing-desktop.webp" width="100%" alt="À toute — landing page preview">
+  <img src="https://raw.githubusercontent.com/Hanaberrached/a-tte-showcase/main/assets/screens/atte-landing-desktop.webp" width="100%" alt="À toute — aperçu de l’application">
 </a>
 
-Finds the fairest meeting point for 2 to 6 people in the Paris region from everyone’s real transit time, then suggests places nearby.
+Une application qui trouve un point de rendez-vous équitable pour 2 à 6 personnes en Île-de-France, selon le temps de trajet réel de chacun. Elle propose aussi des lieux à proximité.
 
-[Product site](https://a-tte.fr/) · [Showcase](https://github.com/Hanaberrached/a-tte-showcase)
+[Voir le site](https://a-tte.fr/) · [Découvrir le projet](https://github.com/Hanaberrached/a-tte-showcase)
