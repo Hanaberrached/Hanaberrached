@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hana Berrached
 
-<!--
-**Hanaberrached/Hanaberrached** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Featured project
 
-Here are some ideas to get you started:
+### À toute · Mobile app
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://github.com/Hanaberrached/a-tte-showcase">
+  <img src="https://raw.githubusercontent.com/Hanaberrached/a-tte-showcase/main/assets/screens/atte-landing-desktop.webp" width="100%" alt="À toute — landing page preview">
+</a>
+
+Finds the fairest meeting point for 2 to 6 people in the Paris region from everyone’s real transit time, then suggests places nearby.
+
+[Product site](https://a-tte.fr/) · [Showcase](https://github.com/Hanaberrached/a-tte-showcase)
