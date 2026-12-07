@@ -1,6 +1,6 @@
-# Bonjour, moi c’est Hana 👋
+# C'est Hana ! 
 
-Ingénieure en systèmes d’information formée au **CESI**, je recherche mon **premier emploi**. Mon parcours associe développement, intelligence artificielle et cybersécurité. J’ai développé des outils Python chez Camileia, contribué au pilotage de projets IA chez Comutitres et réalisé des investigations numériques chez Uriel Expert.
+Ingénieure en systèmes d’information formée au **CESI**, je recherche mon **premier emploi**. Mon parcours associe développement, intelligence artificielle et forensic digital. J’ai développé des outils Python chez Camileia, contribué au pilotage de projets IA chez Comutitres et réalisé des investigations numériques chez Uriel Expert.
 
 **Développement** &nbsp; ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-222222?style=flat&logo=flask&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
