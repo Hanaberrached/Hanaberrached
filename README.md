@@ -10,7 +10,7 @@ Ingénieure en systèmes d’information formée au **CESI**, je recherche mon *
 
 **Gestion de projet** &nbsp; ![Agile](https://img.shields.io/badge/Agile-2563EB?style=flat) ![Project Monitor](https://img.shields.io/badge/Project%20Monitor-5B21B6?style=flat) ![Microsoft Office](https://img.shields.io/badge/Microsoft%20Office-C43E1C?style=flat)
 
-## Projet à la une
+## Projets à la une
 
 ### À toute · Application mobile
 
@@ -21,3 +21,13 @@ Ingénieure en systèmes d’information formée au **CESI**, je recherche mon *
 Une application qui trouve un point de rendez-vous équitable pour 2 à 6 personnes en Île-de-France, selon le temps de trajet réel de chacun. Elle propose aussi des lieux à proximité.
 
 [Voir le site](https://a-tte.fr/) · [Découvrir le projet](https://github.com/Hanaberrached/a-tte-showcase)
+
+### Horbit · Données satellites et visualisation 3D
+
+<a href="https://github.com/Hanaberrached/horbit-showcase">
+  <img src="https://github.com/user-attachments/assets/18284e8f-1987-4578-82e8-eb21bcf2b494" width="100%" alt="Horbit — globe 3D et prochains passages satellites">
+</a>
+
+Une application qui visualise les passages de Sentinel-2 et Landsat, explore les archives d’images et estime les chances d’obtenir une image claire. Elle propose aussi un suivi des réceptions radio du réseau SatNOGS.
+
+[Voir le site](https://horbit.hanaberrached.com/) · [Découvrir le projet](https://github.com/Hanaberrached/horbit-showcase)
